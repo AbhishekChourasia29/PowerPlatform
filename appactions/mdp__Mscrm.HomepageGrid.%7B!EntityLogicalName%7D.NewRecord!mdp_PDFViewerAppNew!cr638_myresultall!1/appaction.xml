@@ -1,0 +1,41 @@
+<appaction uniquename="mdp__Mscrm.HomepageGrid.{!EntityLogicalName}.NewRecord!mdp_PDFViewerAppNew!cr638_myresultall!1">
+  <appmoduleid>
+    <uniquename>mdp_PDFViewerAppNew</uniquename>
+  </appmoduleid>
+  <buttonaccessibilitytext default="New">
+    <label description="New" languagecode="1033" />
+  </buttonaccessibilitytext>
+  <buttonlabeltext default="CenterList">
+    <label description="CenterList" languagecode="1033" />
+  </buttonlabeltext>
+  <buttontooltipdescription default="Create a new {EntityLogicalNameMarker} record.">
+    <label description="Create a new {EntityLogicalNameMarker} record." languagecode="1033" />
+  </buttontooltipdescription>
+  <buttontooltiptitle default="New">
+    <label description="New" languagecode="1033" />
+  </buttontooltiptitle>
+  <context>1</context>
+  <contextentity>
+    <logicalname>cr638_myresultall</logicalname>
+  </contextentity>
+  <contextvalue>cr638_myresultall</contextvalue>
+  <fonticon>$clientsvg:Accept</fonticon>
+  <hidden>0</hidden>
+  <iscustomizable>1</iscustomizable>
+  <isdisabled>0</isdisabled>
+  <isgrouptitlehidden>0</isgrouptitlehidden>
+  <location>1</location>
+  <name>Mscrm.HomepageGrid.{!EntityLogicalName}.NewRecord</name>
+  <onclickeventjavascriptfunctionname>CenterFullPDF</onclickeventjavascriptfunctionname>
+  <onclickeventjavascriptparameters>[]</onclickeventjavascriptparameters>
+  <onclickeventjavascriptwebresourceid>
+    <webresourceid>98f59742-9505-f111-8406-6045bdcde950</webresourceid>
+  </onclickeventjavascriptwebresourceid>
+  <onclickeventtype>2</onclickeventtype>
+  <origin>2</origin>
+  <sequence>500050005.0000000000</sequence>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <type>0</type>
+  <visibilitytype>2</visibilitytype>
+</appaction>
